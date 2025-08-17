@@ -1,0 +1,94 @@
+.model {
+  display: none; /* по умолчанию скрыто */
+  position: fixed;
+  z-index: 100;
+  left: 0; top: 0; right: 0; bottom: 0;
+  background: rgba(60,40,60,0.23);
+  justify-content: center;
+  align-items: center;
+  width: 100vw; height: 100vh;
+}
+
+.model.active {
+  display: flex;
+  animation: modal-fade-in .25s;
+}
+
+@keyframes modal-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+
+.modal-content h2 {
+  color: #d3687c;
+  margin-bottom: 20px;
+}
+
+#order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#order-form input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #dfc2d9;
+  font-size: 1rem;
+  margin-bottom: 0;
+  outline: none;
+  background: #fbeee6;
+  transition: border .2s;
+}
+#order-form input:focus {
+  border: 1.5px solid #d3687c;
+}
+
+#order-form button[type="submit"] {
+  background: linear-gradient(90deg, #ffb3c6 0%, #64bfa4 100%);
+  color: #fff;
+  font-size: 1.07rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 23px;
+  padding: 10px 0;
+margin-top: 8px;
+  cursor: pointer;
+  transition: background .2s, transform .11s;
+}
+#order-form button[type="submit"]:hover {
+  background: linear-gradient(90deg, #e16a80 0%, #39a888 100%);
+  transform: scale(1.03);
+}
+
+#go {
+  background: none;
+  color: #64bfa4;
+  border: none;
+  margin-top: 2px;
+  font-size: .98rem;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color .2s;
+}
+#go:hover {
+  color: #3e8d68;
+}
+
+.modal-content { 
+    background: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+ 
+
+

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/cart.css" />
+  <title>Document</title>
+</head>
+
+<body>
+  
+  <header class="header">
+    <div class="logo">
+      <h1>FlowerShop🌹</h1>
+    </div>
+
+    <nav class="navigation">
+      <ul class="menu">
+        <li><a href="./home.html">Главная</a></li>
+        <li><a href="./about.html">О нас</a></li>
+        <li><a href="./about2.html">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="cart" style="cursor: pointer;">
+      🛒 Корзина (<span class="cart-count">0</span>)
+    </div>
+  </header>
+<h2>Наши товары</h2>
+  <main class="main-content">
+    <section class="products">
+      <div class="product-list">
+      </div>
+      <div class="product-list">
+      </div>
+    </section>
+    
+    <aside class="sidebar">
+      <h3>Фильтры</h3>
+      <div class="filters">
+        <input type="text" id="search-input" placeholder="Поиск товаров..." />
+
+        <select id="sort-select">
+          <option value="default">Без сортировки</option>
+          <option value="price-asc">Цена: по возрастанию</option>
+          <option value="price-desc">Цена: по убыванию</option>
+          <option value="name-asc">Название: A→Я</option>
+          <option value="name-desc">Название: Я→A</option>
+        </select>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© 2025 FlowerShop🌹</p>
+      <p>Телефон: +7 (123) 456-78-90</p>
+      <p>Email: info@FlowerShop.ru</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
